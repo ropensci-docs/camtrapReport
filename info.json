@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "7124c718fb414811fee55d63a190f7cdb76c0c35",
+    "author": "Elham Ebrahimi <eebrahimi.bio@gmail.com>",
+    "time": "2026-12-03T10:02:38Z",
+    "files": 1,
+    "merge": false,
+    "message": "Add manual macOS ARM64 validation workflow\n"
+  },
+  "repo": "https://github.com/spatialecology/camtrapReport",
+  "pkg": "camtrapReport",
+  "time": "2026-12-03T10:57:20Z"
+}
